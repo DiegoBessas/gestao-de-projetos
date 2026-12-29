@@ -1,0 +1,1 @@
+Coloque nesta pasta os prints do quadro no Trello (visão geral e uma lista aberta) e cole o link do quadro no README.md. Se o Trello não for usado, apague este arquivo e use a planilha Backlog_do_projeto.xlsx (abas 'Kanban do projeto' e 'Kanban das atividades') como ferramenta equivalente.

@@ -1,0 +1,99 @@
+Como montar o quadro no Trello: crie uma lista por bloco abaixo e cole as linhas (um cartão por linha).
+
+== Lista: Backlog do produto (priorizado) ==
+Cadastro e login (aluno, veterano e professor) Alto | valor Alto / esforço Briefing do PO | Sprint 1
+Agenda de provas e trabalhos com alertas Alto | valor Alto / esforço Briefing do PO | Sprint 2
+Notificações (canal e antecedência dos alertas) Médio | valor Baixo / esforço Proposto pelo grupo | Sprint 2
+Notas detalhadas: consulta e visão de desempenho Médio | valor Baixo / esforço Briefing do PO | Sprint 3
+Cálculo automático de médias Alto | valor Alto / esforço Briefing do PO | Sprint 3
+Material de apoio colaborativo e verificado Alto | valor Baixo / esforço Briefing do PO | Sprint 4
+Fórum de dúvidas (só estudantes) Médio | valor Alto / esforço Briefing do PO | Sprint 4
+Fila de aprovação de materiais Médio | valor Baixo / esforço Proposto pelo grupo | Sprint 5
+Canal de perguntas a professores e tutores Alto | valor Médio / esforço Briefing do PO | Sprint 5
+Busca e filtros do material por disciplina Médio | valor Baixo / esforço Proposto pelo grupo | Sprint 6
+Área de dicas de estudo e organização Médio | valor Baixo / esforço Briefing do PO | Sprint 6
+Exportação do relatório de desempenho em PDF Médio | valor Baixo / esforço Proposto pelo grupo | Sprint 6
+
+== Lista: Fora do escopo ==
+Mural de comunicados e notícias Médio
+Integração com Google Calendar/Outlook Médio
+Ranking de engajamento (gamificação) Médio
+Painel de engajamento para a coordenação Médio
+
+== Lista: Sprint 1 · Fundação e acesso (sem. 1–2) ==
+T0.1 Setup, CI, banco e contas | DevOps | 24 h
+T0.2 App base com Capacitor | Full Stack | 16 h
+T1.1 Perfis e permissões (API) | Tech Lead | 24 h
+T1.2 Login seguro e recuperação | Tech Lead | 24 h
+T1.3 Telas de cadastro e login | Front-end | 40 h
+T1.4 Consentimento LGPD | Full Stack | 16 h
+T1.5 Testes e demo ao PO | Equipe | 16 h
+T0.3 Protótipo de login e agenda | UX/UI | 60 h
+
+== Lista: Sprint 2 · Prazos com alerta (sem. 3–4) ==
+T2.1 API de provas e trabalhos | Tech Lead | 32 h
+T2.2 Telas da agenda semanal | Front-end | 40 h
+T2.3 Alertas de prazo (Celery) | Full Stack | 24 h
+T2.4 Push nativo (FCM) Android e iOS | Full Stack | 24 h
+T2.5 Preferências de alerta | Front-end | 16 h
+T2.6 Deploy e chaves APNs/FCM | DevOps | 16 h
+T2.7 Testes e demo ao PO | Equipe | 8 h
+T2.8 Protótipo de notas e médias | UX/UI | 60 h
+
+== Lista: Sprint 3 · Desempenho (sem. 5–6) ==
+T3.1 API de notas e disciplinas | Full Stack | 16 h
+T3.2 Telas de notas detalhadas | Front-end | 24 h
+T3.3 Regras de cálculo de média | Tech Lead | 32 h
+T3.4 Telas de médias e desempenho | Front-end | 32 h
+T3.5 Testes automáticos das médias | QA | 24 h
+T3.6 API de médias e histórico | Full Stack | 16 h
+T3.7 Testes e demo ao PO | QA | 16 h
+T3.8 Protótipo de fórum e material | UX/UI | 60 h
+
+== Lista: Sprint 4 · Comunidade e conteúdo (sem. 7–8) ==
+T4.1 Storage R2/S3 e permissões | Tech Lead | 16 h
+T4.2 Envio e lista de materiais | Full Stack | 24 h
+T4.3 API de tópicos e respostas | Tech Lead | 32 h
+T4.4 Telas do fórum | Front-end | 40 h
+T4.5 Melhor resposta no fórum | Full Stack | 16 h
+T4.6 Testes do fórum | QA | 16 h
+T4.7 Testes e demo ao PO | QA | 16 h
+T4.8 Protótipo de canal e relatório | UX/UI | 60 h
+
+== Lista: Sprint 5 · Professores e qualidade (sem. 9–10) ==
+T5.1 Fila de aprovação (API e tela) | Full Stack | 24 h
+T5.2 Selo de verificado | Front-end | 16 h
+T5.3 Canal com professores (API) | Tech Lead | 24 h
+T5.4 Canal com professores (telas) | Front-end | 32 h
+T5.5 Testes do canal e da fila | QA | 24 h
+T5.6 Build de teste nas lojas | DevOps | 24 h
+T5.7 Correções do build de teste | Full Stack | 16 h
+
+== Lista: Sprint 6 · Fechamento e publicação (sem. 11–12) ==
+T6.1 Busca no material (API) | Tech Lead | 16 h
+T6.2 Busca no material (tela) | Front-end | 24 h
+T6.3 Área de dicas e conteúdo | Full Stack | 40 h
+T6.4 Relatório de notas em PDF | Tech Lead | 24 h
+T6.5 Tela de exportação | Front-end | 16 h
+T6.6 Publicação nas lojas | DevOps | 24 h
+T6.7 Testes finais e estabilização | QA | 16 h
+
+== Lista: Atividades do trabalho · Concluído ==
+Ler o enunciado e o briefing do PO
+Montar o backlog inicial (16 itens: 10 do briefing e 6 propostos)
+Estimar valor e esforço dos itens
+Priorizar o backlog e dividir em 6 sprints de 2 semanas
+Dimensionar a equipe simulada (7 profissionais) e o orçamento de R$ 200.000
+Escolher as tecnologias do produto
+Detalhar o quadro Kanban das sprints 1 a 6 (48 tarefas)
+Registrar riscos, reserva de risco e ordem de corte
+Montar a apresentação da Parte 1
+Incorporar as orientações do professor (equipe simulada, sprints livres, Kanban)
+
+== Lista: Atividades do trabalho · Em andamento ==
+Montar o pacote de entrega (README, backlog, prints)
+Registrar o quadro no Trello e os prints
+
+== Lista: Atividades do trabalho · A fazer ==
+Validar a priorização do backlog com o PO
+Parte 2: simular as sprints (Planning, Daily, Review e Retrospective)

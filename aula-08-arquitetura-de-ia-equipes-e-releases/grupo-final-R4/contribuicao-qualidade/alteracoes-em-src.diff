@@ -1,0 +1,47 @@
+--- a/src/api/util.ts	2026-12-29 11:00:36.050987227 -0300
++++ b/src/api/util.ts	2026-12-29 11:01:40.294795733 -0300
+@@ -22,15 +22,18 @@
+ 
+ export const deDecimos = (d: number) => d / 10;
+ 
++/** Maior valor que cabe numa coluna INT do PostgreSQL. Acima disso o banco responde com erro e a API devolveria 500. */
++export const INT_MAX = 2_147_483_647;
++
+ export function inteiroPositivo(v: unknown, campo: string): number {
+   const n = Number(v);
+-  if (!Number.isInteger(n) || n <= 0) throw recusa(`${campo} deve ser um inteiro maior que zero`);
++  if (!Number.isInteger(n) || n <= 0 || n > INT_MAX) throw recusa(`${campo} deve ser um inteiro maior que zero`);
+   return n;
+ }
+ 
+ /** IDs vindos da URL; inválido vira 404 (não revela nada). */
+ export function idDaUrl(v: unknown): number {
+   const n = Number(v);
+-  if (!Number.isInteger(n) || n <= 0) throw naoEncontrado();
++  if (!Number.isInteger(n) || n <= 0 || n > INT_MAX) throw naoEncontrado();
+   return n;
+ }
+--- a/src/api/app.ts	2026-12-29 11:00:36.049480262 -0300
++++ b/src/api/app.ts	2026-12-29 11:01:40.294657626 -0300
+@@ -60,6 +60,10 @@
+       res.status(400).json({ erro: 'JSON inválido' });
+       return;
+     }
++    if (err instanceof URIError) {
++      res.status(400).json({ erro: 'endereço inválido' }); // ex.: "%" solto na URL; não é erro do servidor
++      return;
++    }
+     console.error(err);
+     res.status(500).json({ erro: 'erro interno' });
+   });
+--- a/src/web/App.tsx	2026-12-29 11:00:36.051297807 -0300
++++ b/src/web/App.tsx	2026-12-29 11:17:57.499622869 -0300
+@@ -99,7 +99,7 @@
+         </nav>
+         <button className="secundario" onClick={() => api('POST', '/auth/logout').then(aoSair)}>Sair</button>
+       </header>
+-      {aba === 'calendario' ? <Eventos disciplinas={disciplinas} /> : <>
++      {aba === 'calendario' ? <><h1>Calendário</h1><Eventos disciplinas={disciplinas} /></> : <>
+       <h1>Minhas disciplinas</h1>
+       {alertas.map((a) => (
+         <p key={a.disciplinaId} className="alerta" role="alert">

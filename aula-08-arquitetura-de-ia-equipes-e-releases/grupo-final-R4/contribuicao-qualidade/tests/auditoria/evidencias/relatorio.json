@@ -1,0 +1,236 @@
+[
+  {
+    "perfil": "celular-390",
+    "tela": "01-login",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 390,
+    "larguraJanela": 390,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "email"
+    }
+  },
+  {
+    "perfil": "celular-390",
+    "tela": "02-login-com-erro",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 390,
+    "larguraJanela": 390,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "email"
+    }
+  },
+  {
+    "perfil": "celular-390",
+    "tela": "03-painel-vazio",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 390,
+    "larguraJanela": 390,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "nome"
+    }
+  },
+  {
+    "perfil": "celular-390",
+    "tela": "04-painel-com-alerta",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 390,
+    "larguraJanela": 390,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "nome"
+    }
+  },
+  {
+    "perfil": "celular-390",
+    "tela": "05-detalhe-notas-e-faltas",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 390,
+    "larguraJanela": 390,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "Nota de P1"
+    }
+  },
+  {
+    "perfil": "celular-390",
+    "tela": "06-calendario",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 390,
+    "larguraJanela": 390,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "titulo"
+    }
+  },
+  {
+    "perfil": "celular-320",
+    "tela": "01-login",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 320,
+    "larguraJanela": 320,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "email"
+    }
+  },
+  {
+    "perfil": "celular-320",
+    "tela": "02-login-com-erro",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 320,
+    "larguraJanela": 320,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "email"
+    }
+  },
+  {
+    "perfil": "celular-320",
+    "tela": "03-painel-vazio",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 320,
+    "larguraJanela": 320,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "nome"
+    }
+  },
+  {
+    "perfil": "celular-320",
+    "tela": "04-painel-com-alerta",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 320,
+    "larguraJanela": 320,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "nome"
+    }
+  },
+  {
+    "perfil": "celular-320",
+    "tela": "05-detalhe-notas-e-faltas",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 320,
+    "larguraJanela": 320,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "Nota de P1"
+    }
+  },
+  {
+    "perfil": "celular-320",
+    "tela": "06-calendario",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 320,
+    "larguraJanela": 320,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "titulo"
+    }
+  },
+  {
+    "perfil": "desktop-1280",
+    "tela": "01-login",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 1280,
+    "larguraJanela": 1280,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "email"
+    }
+  },
+  {
+    "perfil": "desktop-1280",
+    "tela": "02-login-com-erro",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 1280,
+    "larguraJanela": 1280,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "email"
+    }
+  },
+  {
+    "perfil": "desktop-1280",
+    "tela": "03-painel-vazio",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 1280,
+    "larguraJanela": 1280,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "nome"
+    }
+  },
+  {
+    "perfil": "desktop-1280",
+    "tela": "04-painel-com-alerta",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 1280,
+    "larguraJanela": 1280,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "nome"
+    }
+  },
+  {
+    "perfil": "desktop-1280",
+    "tela": "05-detalhe-notas-e-faltas",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 1280,
+    "larguraJanela": 1280,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "Nota de P1"
+    }
+  },
+  {
+    "perfil": "desktop-1280",
+    "tela": "06-calendario",
+    "violacoes": [],
+    "incompletos": [],
+    "rolagemHorizontal": false,
+    "larguraConteudo": 1280,
+    "larguraJanela": 1280,
+    "menorAlvo": {
+      "lado": 35,
+      "texto": "titulo"
+    }
+  }
+]
