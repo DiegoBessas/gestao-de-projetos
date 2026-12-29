@@ -48,4 +48,6 @@ Método: testes de caixa-preta por HTTP contra a API real (relógio e e-mail con
 
 ## Situação da proposta
 
-Pacote pronto para o grupo revisar por *pull request*, com a base na versão `spec.md` de hash SHA-256 `182847eb6103c4928472e050ba3299e72d2105faf62faeedf25aa7f5ceb98460`. O PR precisa ser aberto pela conta de Diego e aprovado por quem é dono do código; até isso acontecer, **não se deve afirmar que está integrado ao projeto do grupo**.
+**Pull request aberto por Diego em 29/12/2026:** https://github.com/augustodbatista/plataforma-estudantil/pull/11 (o repositório é privado; o link só abre para quem tem acesso).
+
+A base é a versão do `spec.md` com hash SHA-256 `182847eb6103c4928472e050ba3299e72d2105faf62faeedf25aa7f5ceb98460`. Até o grupo revisar e aprovar, **não se deve afirmar que a contribuição está integrada ao projeto**; este README será atualizado quando houver decisão.
